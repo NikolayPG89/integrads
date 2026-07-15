@@ -16,7 +16,12 @@
     if(window.__TITLES__&&window.__TITLES__[lang])document.title=window.__TITLES__[lang];
     try{localStorage.setItem('integra_lang',lang);}catch(e){}
   }
-  var saved='en';
+  var saved='bg';
+  try{
+    var stored=localStorage.getItem('integra_lang');
+    if(stored==='bg'||stored==='en')saved=stored;
+    else if(document.documentElement.lang==='bg'||document.documentElement.lang==='en')saved=document.documentElement.lang;
+  }catch(e){}
   document.querySelectorAll('.id-lang button').forEach(function(b){b.addEventListener('click',function(){applyLang(b.getAttribute('data-lang'));});});
   applyLang(saved);
 })();
