@@ -1,0 +1,130 @@
+[33mcommit 1541dd067fa5fa256657372ce634752f45da6c52[m[33m ([m[1;36mHEAD[m[33m)[m
+Author: Nikolay Gergov <pugile@abv.bg>
+Date:   Wed Jul 15 18:11:17 2026 +0300
+
+    Initial commit - Integra Digital Solutions website
+
+[1mdiff --git a/integra/about.html b/integra/about.html[m
+[1mnew file mode 100644[m
+[1mindex 0000000..efded65[m
+[1m--- /dev/null[m
+[1m+++ b/integra/about.html[m
+[36m@@ -0,0 +1,694 @@[m
+[32m+[m[32m﻿<!doctype html>[m
+[32m+[m[32m<html lang="bg">[m
+[32m+[m[32m  <head>[m
+[32m+[m[32m    <meta charset="UTF-8" />[m
+[32m+[m[32m    <meta name="viewport" content="width=device-width, initial-scale=1.0" />[m
+[32m+[m[32m    <title>За нас — Integra Digital Solutions</title>[m
+[32m+[m[32m    <link rel="icon" type="image/svg+xml" href="assets/favicon-v3.svg" />[m
+[32m+[m[32m    <link rel="stylesheet" href="css/styles.css" />[m
+[32m+[m[32m  </head>[m
+[32m+[m[32m  <body>[m
+[32m+[m[32m    <header class="id-nav">[m
+[32m+[m[32m      <div class="id-wrap id-nav__inner">[m
+[32m+[m[32m        <a href="index.html" class="id-logo"[m
+[32m+[m[32m          ><img[m
+[32m+[m[32m            class="id-logo__mark"[m
+[32m+[m[32m            src="assets/integra-network-cube-transparent.svg"[m
+[32m+[m[32m            alt="INTEGRA Digital Solutions"[m
+[32m+[m[32m          /><span class="id-logo__text"[m
+[32m+[m[32m            ><span class="id-logo__word">INTEGRA</span[m
+[32m+[m[32m            ><span class="id-logo__sub">Digital Solutions</span></span[m
+[32m+[m[32m          ></a[m
+[32m+[m[32m        >[m
+[32m+[m[32m        <div class="id-nav__right">[m
+[32m+[m[32m          <nav class="id-nav__links">[m
+[32m+[m[32m            <a href="index.html" class="" data-i18n="nav_home">Начало</a[m
+[32m+[m[32m            ><a href="services.html" class="" data-i18n="nav_services">Услуги</a[m
+[32m+[m[32m            ><a href="about.html" class="is-active" data-i18n="nav_about"[m
+[32m+[m[32m              >За нас</a[m
+[32m+[m[32m            ><a href="contact.html" class="" data-i18n="nav_contact">Контакти</a[m
+[32m+[m[32m            ><a href="contact.html" class="id-nav__cta" data-i18n="nav_cta"[m
+[32m+[m[32m              >Заявете консултация</a[m
+[32m+[m[32m            >[m
+[32m+[m[32m          </nav>[m
+[32m+[m[32m          <span class="id-lang"[m
+[32m+[m[32m            ><button data-lang="bg">BG</button[m
+[32m+[m[32m            ><button data-lang="en">EN</button></span[m
+[32m+[m[32m          ><button class="id-nav__burger" aria-label="Menu">[m
+[32m+[m[32m            <span></span><span></span><span></span>[m
+[32m+[m[32m          </button>[m
+[32m+[m[32m        </div>[m
+[32m+[m[32m      </div>[m
+[32m+[m[32m    </header>[m
+[32m+[m[32m    <section class="id-pagehead id-grid-bg">[m
+[32m+[m[32m      <div class="id-wrap id-pagehead__in">[m
+[32m+[m[32m        <div[m
+[32m+[m[32m          class="id-kicker"[m
+[32m+[m[32m          style="color: var(--id-cyan)"[m
+[32m+[m[32m          data-i18n="ab_kicker"[m
+[32m+[m[32m        >[m
+[32m+[m[32m          За нас[m
+[32m+[m[32m        </div>[m
+[32m+[m[32m        <h1 data-i18n="ab_h1">Екипът зад надеждната ви ИТ среда</h1>[m
+[32m+[m[32m        <p data-i18n="ab_lead">[m
+[32m+[m[32m          Вярваме, че добре управляваните технологии трябва да работят безшумно[m
+[32m+[m[32m          във фона на бизнеса. Затова създадохме Integra.[m
+[32m+[m[32m        </p>[m
+[32m+[m[32m      </div>[m
+[32m+[m[32m    </section>[m
+[32m+[m[32m    <section class="id-section">[m
+[32m+[m[32m      <div class="id-wrap id-prose">[m
+[32m+[m[32m        <p data-i18n-html="ab_p1">[m
+[32m+[m[32m          <strong[m
+[32m+[m[32m            >Integra Digital Solutions съществува по една проста[m
+[32m+[m[32m            причина:</strong[m
+[32m+[m[32m          >[m
+[32m+[m[32m          за повечето организации предизвикателството не е липсата на[m
+[32m+[m[32m          технологии, а липсата на свързаност, последователност и ясна[m
+[32m+[m[32m          отговорност за тяхната поддръжка. Системите са налице, но работят[m
+[32m+[m[32m          изолирано и никой не носи цялостна отговорност за резултата.[m
+[32m+[m[32m        </p>[m
+[32m+[m[32m        <p data-i18n="ab_p2">[m
+[32m+[m[32m          Попълваме точно тази празнина. Интегрираме системите, на които вече[m
+[32m+[m[32m          разчитате, и поемаме отговорността за тяхната поддръжка, мониторинг и[m
+[32m+[m[32m          защита — по ясно договорени SLA. Без обвързване, без излишен жаргон и[m
+[32m+[m[32m          без неприятни изненади.[m
+[32m+[m[32m        </p>[m
+[32m+[m[32m        <p data-i18n="ab_p3">[m
+[32m+[m[32m          Резултатът е ИТ среда, която работи спокойно и предвидимо, и екип, на[m
+[32m+[m[32m          който можете да разчитате, когато е нужна реакция.[m
+[32m+[m[32m        </p>[m
+[32m+[m[32m      </div>[m
+[32m+[m[32m    </section>[m
+[32m+[m[32m    <section class="id-section id-section--cloud">[m
+[32m+[m[32m      <div class="id-wrap">[m
+[32m+[m[32m        <div class="id-head--center">[m
+[32m+[m[32m          <div class="id-kicker" data-i18n="val_kicker">Нашите принципи</div>[m
+[32m+[m[32m          <h2 class="id-h2" data-i18n="val_h2">[m
+[32m+[m[32m            Принципи, по които не правим компромис[m
+[32m+[m[32m          </h2>[m
+[32m+[m[32m        </div>[m
+[32m+[m[32m        <div class="id-values">[m
+[32m+[m[32m          <div class="id-value reveal">[m
+[32m+[m[32m            <span class="n">01</span>[m
+[32m+[m[32m            <h4 data-i18n="val1_t">Отговорност</h4>[m
+[32m+[m[32m            <p data-i18n="val1_p">[m
+[32m+[m[32m              Когато възникне проблем, не прехвърляме вината. Поемаме[m
+[32m+[m[32m              отговорност за резултата от край до край.[m
+[32m+[m[32m            </p>[m
+[32m+[m[32m          </div>[m
+[32m+[m[32m          <div class="id-value reveal">[m
+[32m+[m[32m            <span class="n">02</span>[m
+[32m+[m[32m            <h4 data-i18n="val2_t">Прозрачност</h4>[m
+[32m+[m[32m            <p data-i18n="val2_p">[m
+[32m+[m[32m              Ясни SLA, прозрачна отчетност и предвидим ценови модел. Винаги[m
+[32m+[m[32m              знаете къде се намирате.[m
+[32m+[m[32m            </p>[m
+[32m+[m[32m          </div>[m
+[32m+[m[32m          <div class="id-value reveal">[m
+[32m+[m[32m            <span class="n">03</span>[m
+[32m+[m[32m            <h4 data-i18n="val3_t">Технологична независимост</h4>[m
+[32m+[m[32m            <p data-i18n="val3_p">[m
+[32m+[m[32m              Препоръчваме решенията, които са правилни за вашия бизнес, а не[m
+[32m+[m[32m              тези, които са удобни за нас. Технологичният ви стек остава ваш.[m
+[32m+[m[32m            </p>[m
+[32m+[m[32m          </div>[m
+[32m+[m[32m          <div class="id-value reveal">[m
+[32m+[m[32m            <span class="n">04</span>[m
+[32m+[m[32m            <h4 data-i18n
