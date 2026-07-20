@@ -24,11 +24,11 @@ window.__I18N__ = {
     "en": "System integration"
   },
   "svc_maintenance_t": {
-    "bg": "Управляеми ИТ услуги",
+    "bg": "Управляеми IT услуги",
     "en": "IT maintenance & support"
   },
   "svc_infra_t": {
-    "bg": "ИТ инфраструктура и облачни решения",
+    "bg": "IT инфраструктура и облачни решения",
     "en": "Infrastructure & cloud"
   },
   "svc_monitoring_t": {
@@ -48,7 +48,7 @@ window.__I18N__ = {
     "en": "Disaster recovery & continuity"
   },
   "hero_eyebrow": {
-    "bg": "Системна интеграция и управляеми ИТ услуги",
+    "bg": "Системна интеграция и управляеми IT услуги",
     "en": "System integration & IT maintenance"
   },
   "hero_h1": {
@@ -56,7 +56,7 @@ window.__I18N__ = {
     "en": "Every system, <span class=\"grad\">connected.</span><br/>Every day, <span class=\"grad\">covered.</span>"
   },
   "hero_lead": {
-    "bg": "Integra Digital Solutions интегрира платформите, на които вече разчитате, и поема тяхната поддръжка, мониторинг и защита, така че ИТ средата ви да работи надеждно, а екипът ви да е фокусиран върху развитието на бизнеса.",
+    "bg": "Integra Digital Solutions интегрира платформите, на които вече разчитате, и поема тяхната поддръжка, мониторинг и защита, така че IT средата ви да работи надеждно, а екипът ви да е фокусиран върху развитието на бизнеса.",
     "en": "Integra Digital Solutions integrates the platforms you already run and keeps the whole estate maintained, monitored and secure — so your technology stops being a daily worry."
   },
   "hero_btn1": {
@@ -112,11 +112,11 @@ window.__I18N__ = {
     "en": "What we do"
   },
   "wwd_h2": {
-    "bg": "Един партньор за цялата ви ИТ среда.",
+    "bg": "Един партньор за цялата ви IT среда.",
     "en": "One partner for connecting and running your IT"
   },
   "wwd_sub": {
-    "bg": "От системна интеграция до ежедневна експлоатация и техническа поддръжка, поемаме пълния жизнен цикъл на вашата ИТ инфраструктура.",
+    "bg": "От системна интеграция до ежедневна експлоатация и техническа поддръжка, поемаме пълния жизнен цикъл на вашата IT инфраструктура.",
     "en": "From joining disconnected systems to the day-to-day upkeep that keeps them healthy — we cover the full lifecycle."
   },
   "tile_integration": {
@@ -192,7 +192,7 @@ window.__I18N__ = {
     "en": "24/7 monitoring catches anomalies early, so most incidents are resolved before you notice."
   },
   "why_s1": {
-    "bg": "години общ експертен опит в ИТ инфраструктурата",
+    "bg": "години общ експертен опит в IT инфраструктурата",
     "en": "years of combined infrastructure experience"
   },
   "why_s2": {
@@ -264,7 +264,7 @@ window.__I18N__ = {
     "en": "The platforms you already run"
   },
   "hcta_h2": {
-    "bg": "Нека ИТ средата ви работи предвидимо.",
+    "bg": "Нека IT средата ви работи предвидимо.",
     "en": "Let's make your systems boring again"
   },
   "hcta_p": {
@@ -284,7 +284,7 @@ window.__I18N__ = {
     "en": "Connect it. Run it. Keep it healthy."
   },
   "sv_lead": {
-    "bg": "Пълен набор от услуги за системна интеграция, ИТ инфраструктура, киберсигурност и управляеми ИТ услуги, предоставени от един отговорен екип.",
+    "bg": "Пълен набор от услуги за системна интеграция, IT инфраструктура, киберсигурност и управляеми IT услуги, предоставени от един отговорен екип.",
     "en": "A complete set of integration and managed-IT services, delivered by one accountable team."
   },
   "sv_integration_d": {
@@ -460,7 +460,7 @@ window.__I18N__ = {
     "en": "Work with us the way that fits"
   },
   "eng_sub": {
-    "bg": "Независимо дали ви е нужен еднократен проект по интеграция или дългосрочен партньор за управление на ИТ средата, моделът на работа се адаптира към вашите приоритети.",
+    "bg": "Независимо дали ви е нужен еднократен проект по интеграция или дългосрочен партньор за управление на IT средата, моделът на работа се адаптира към вашите приоритети.",
     "en": "Whether you need a one-off integration project or a long-term managed-IT partner, the commercial model adapts to you."
   },
   "eng1_t": {
@@ -492,7 +492,7 @@ window.__I18N__ = {
     "en": "Not sure where to start?"
   },
   "svcta_p": {
-    "bg": "Повечето ангажименти започват с кратка, необвързваща оценка на текущата ви ИТ среда.",
+    "bg": "Повечето ангажименти започват с кратка, необвързваща оценка на текущата ви IT среда.",
     "en": "Most engagements begin with a short, no-obligation assessment of your current systems."
   },
   "svcta_btn": {
@@ -504,7 +504,7 @@ window.__I18N__ = {
     "en": "About"
   },
   "ab_h1": {
-    "bg": "Екипът зад надеждната ви ИТ среда",
+    "bg": "Екипът зад надеждната ви IT среда",
     "en": "The team behind the uptime"
   },
   "ab_lead": {
@@ -520,7 +520,7 @@ window.__I18N__ = {
     "en": "We close that gap. We integrate the systems you already depend on, then take responsibility for maintaining, monitoring and securing them — under SLAs you can hold us to. No lock-in, no jargon, no surprise downtime."
   },
   "ab_p3": {
-    "bg": "Резултатът е ИТ среда, която работи спокойно и предвидимо, и екип, на който можете да разчитате, когато е нужна реакция.",
+    "bg": "Резултатът е IT среда, която работи спокойно и предвидимо, и екип, на който можете да разчитате, когато е нужна реакция.",
     "en": "The result is technology that quietly does its job, and a team you can call when it doesn't."
   },
   "val_kicker": {
@@ -592,7 +592,7 @@ window.__I18N__ = {
     "en": "average managed uptime"
   },
   "abcta_h2": {
-    "bg": "Нека обсъдим вашата ИТ среда",
+    "bg": "Нека обсъдим вашата IT среда",
     "en": "Let's talk about your systems"
   },
   "abcta_p": {
@@ -636,7 +636,7 @@ window.__I18N__ = {
     "en": "Support & SLA"
   },
   "ct_sla_p": {
-    "bg": "24/7 за клиенти с управлявани ИТ услуги<br/>Приоритетна реакция по договорени SLA",
+    "bg": "24/7 за клиенти с управлявани IT услуги<br/>Приоритетна реакция по договорени SLA",
     "en": "24/7 for managed clients<br/>Priority response under agreed SLAs"
   },
   "ct_office_t": {
@@ -660,7 +660,7 @@ window.__I18N__ = {
     "en": "Email us to book →"
   },
   "foot_about": {
-    "bg": "Системна интеграция, ИТ инфраструктура и управляеми ИТ услуги за организации, които не могат да си позволят прекъсване. Свързваме, поддържаме и защитаваме технологиите, на които бизнесът ви разчита.",
+    "bg": "Системна интеграция, IT инфраструктура и управляеми IT услуги за организации, които не могат да си позволят прекъсване. Свързваме, поддържаме и защитаваме технологиите, на които бизнесът ви разчита.",
     "en": "System integration and IT maintenance for organisations that can't afford downtime. We connect, support and keep your technology running."
   },
   "foot_services": {
@@ -716,7 +716,7 @@ window.__I18N__ = {
     "en": "Privacy Information"
   },
   "cert_20000": {
-    "bg": "Управление на ИТ услуги",
+    "bg": "Управление на IT услуги",
      "en": "IT Service Management"
   }
 };
